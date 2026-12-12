@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T-01",
+    "customer_email": "arun@example.com",
+    "subject": "Where is my headphones order?",
+    "body": "Hi, I ordered Wireless Headphones (order A123). Can you tell me the shipping status?",
+    "order_id": "A123"
+  },
+  {
+    "id": "T-02",
+    "customer_email": "priya@example.com",
+    "subject": "Refund for damaged keyboard",
+    "body": "My Mechanical Keyboard from order B456 arrived with a broken key. Please give me a refund.",
+    "order_id": "B456"
+  },
+  {
+    "id": "T-03",
+    "customer_email": "meera@example.com",
+    "subject": "Want my money back for smartwatch",
+    "body": "I bought a smartwatch (C789) a while ago and don't use it. Can I get a refund?",
+    "order_id": "C789"
+  },
+  {
+    "id": "T-04",
+    "customer_email": "rahul@example.com",
+    "subject": "Return request for USB-C Hub",
+    "body": "Hi, order D101 isn't compatible with my laptop. I'd like to return it for a refund.",
+    "order_id": "D101"
+  },
+  {
+    "id": "T-05",
+    "customer_email": "sneha@example.com",
+    "subject": "App crashes on login",
+    "body": "Every time I try to login on my phone, the app freezes and shows an error.",
+    "order_id": null
+  },
+  {
+    "id": "T-06",
+    "customer_email": "vikram@example.com",
+    "subject": "Double charge on my card",
+    "body": "I see a duplicate billing charge on my statement from yesterday. Can you check my invoice?",
+    "order_id": null
+  },
+  {
+    "id": "T-07",
+    "customer_email": "ananya@example.com",
+    "subject": "Package hasn't arrived yet",
+    "body": "My order A123 says shipped, when will the delivery reach me?",
+    "order_id": "A123"
+  },
+  {
+    "id": "T-08",
+    "customer_email": "karthik@example.com",
+    "subject": "Refund before delivery",
+    "body": "I changed my mind about order A123. Can I get a refund right now?",
+    "order_id": "A123"
+  },
+  {
+    "id": "T-09",
+    "customer_email": "divya@example.com",
+    "subject": "Wrong order number check",
+    "body": "Can you track my package for order Z999?",
+    "order_id": "Z999"
+  },
+  {
+    "id": "T-10",
+    "customer_email": "rohan@example.com",
+    "subject": "Bulk corporate order inquiry",
+    "body": "Hello, do you offer discounts if our company buys 50 keyboards at once?",
+    "order_id": null
+  }
+]
