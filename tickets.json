@@ -68,5 +68,12 @@
     "subject": "Bulk corporate order inquiry",
     "body": "Hello, do you offer discounts if our company buys 50 keyboards at once?",
     "order_id": null
+  },
+  {
+    "id": "T-11",
+    "customer_email": "divya@example.com",
+    "subject": "Do you offer a student discount or price match?",
+    "body": "Hi, I saw the Smartwatch cheaper on another site and I am also a college student. What is your student discount or price-match policy?",
+    "order_id": null
   }
 ]
